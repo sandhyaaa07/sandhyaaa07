@@ -4,7 +4,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=sandhyaaa07&style=flat-square&color=blue)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandhyaaa07)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-22c55e?style=flat-square&logo=google-chrome&logoColor=white)](https://sandhyaaa07.github.io/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-22c55e?style=flat-square&logo=google-chrome&logoColor=white)](https://sandhya-07-portfolio.vercel.app/)
 
 </div>
 
@@ -71,14 +71,14 @@
 | Project | Description | Tech Stack |
 |---|---|---|
 | [mcq-learning-system-raspberry-pi](https://github.com/sandhyaaa07/mcq-learning-system-raspberry-pi) | Hardware MCQ Learning System on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
-| [3D Eye for Blind People](https://sandhyaaa07.github.io/) | Assistive device to help blind people sense their surroundings | Arduino, Sensors |
-| [Smart Door Lock System](https://sandhyaaa07.github.io/) | Door-lock system on Arduino UNO that reads an RFID card and unlocks only for an authorised card | Arduino UNO, RFID, Embedded C |
+| [3D Eye for Blind People](https://sandhya-07-portfolio.vercel.app/) | Assistive device to help blind people sense their surroundings | Arduino, Sensors |
+| [Smart Door Lock System](https://sandhya-07-portfolio.vercel.app/) | Door-lock system on Arduino UNO that reads an RFID card and unlocks only for an authorised card | Arduino UNO, RFID, Embedded C |
 
 Live demo: https://mcq-learning-system-raspberry-pi.onrender.com/
 
 ## Website Previews
 
-[![Portfolio](portfolio-screenshot.png)](https://sandhyaaa07.github.io/)
+[![Portfolio](portfolio-screenshot.png)](https://sandhya-07-portfolio.vercel.app/)
 
 ## 🎯 Current Focus
 
@@ -90,7 +90,7 @@ Live demo: https://mcq-learning-system-raspberry-pi.onrender.com/
 ## 🔗 Let's Connect
 
 [![FOLLOW ON GITHUB](https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandhyaaa07)
-[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandhyaaa07.github.io/)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandhya-07-portfolio.vercel.app/)
 [![GMAIL](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandhyasinha093@gmail.com)
 [![WHATSAPP](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916299591146)
 
