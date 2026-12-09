@@ -2,7 +2,7 @@
 
 **Embedded Systems | B.E. Electronics & Communication Engineering student**
 
-B.E. student (pursuing) with hands-on experience building hardware-based projects — an MCQ learning system on Raspberry Pi, a 3D eye for blind people, and a smart door lock system. Seeking an entry-level opportunity in embedded systems to apply practical project experience and grow in hardware and microcontroller-based systems.
+B.E. student (pursuing) with hands-on experience building hardware-based projects, an MCQ learning system on Raspberry Pi, a 3D eye for blind people, and a smart door lock system. Seeking an entry-level opportunity in embedded systems to apply practical project experience and grow in hardware and microcontroller-based systems.
 
 ## Technical Skills
 
@@ -25,9 +25,9 @@ Arduino UNO · RFID · Embedded C
 
 ## Education
 
-- **B.E. in Electronics and Communication Engineering (Pursuing)** — 2024–2027, Government Engineering College, Bhavnagar
-- **Diploma in Electronics Engineering** — 2021–2024, Government Polytechnic College, Sitamarhi
-- **High School (10th)** — 2018–2019, Khushalpur, Nalanda
+- **B.E. in Electronics and Communication Engineering (Pursuing)**, 2024-2027, Government Engineering College, Bhavnagar
+- **Diploma in Electronics Engineering**, 2021-2024, Government Polytechnic College, Sitamarhi
+- **High School (10th)**, 2018-2019, Khushalpur, Nalanda
 
 ## Languages
 
