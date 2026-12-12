@@ -2,31 +2,40 @@
 
 # Hi there, I'm Sandhya Kumari 👋
 
+**Embedded Systems student building real hardware with Raspberry Pi, Arduino & Python**
+
 ![Profile views](https://komarev.com/ghpvc/?username=sandhyaaa07&style=flat-square&color=blue)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandhyaaa07)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-22c55e?style=flat-square&logo=google-chrome&logoColor=white)](https://sandhya-07-portfolio.vercel.app/)
+
+💼 Open to entry-level Embedded Systems opportunities
 
 </div>
 
 ## 👩‍💻 About Me
 
-- 🎓 B.E. Electronics & Communication student (2024-2027), Government Engineering College, Bhavnagar
-
-- 📜 Diploma in Electronics Engineering (2021-2024), Government Polytechnic College, Sitamarhi
-
+- 🎓 B.E. Electronics & Communication student (2024–2027), Government Engineering College, Bhavnagar
+- 📜 Diploma in Electronics Engineering (2021–2024), Government Polytechnic College, Sitamarhi
 - 🔌 Embedded Systems student, building hardware projects on Raspberry Pi and Arduino
-
 - 🤖 Built an MCQ learning system on Raspberry Pi, a 3D eye for blind people, and a smart door lock system
-
 - 📍 Based in Bhavnagar, Gujarat, India
-
 - 🌱 Always learning, always building
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [MCQ Learning System on Raspberry Pi](https://github.com/sandhyaaa07/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system: Flask admin panel + Tkinter touch quiz with a 15-second countdown per question (Design Engineering 2B). [Live demo](https://mcq-learning-system-raspberry-pi.onrender.com/) | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
+| [3D Eye for Blind People](https://sandhya-07-portfolio.vercel.app/) | Assistive device to help blind people sense their surroundings | Arduino, Sensors |
+| [Smart Door Lock System](https://sandhya-07-portfolio.vercel.app/) | Door-lock system on Arduino UNO that reads an RFID card and unlocks only for an authorised card | Arduino UNO, RFID, Embedded C |
+| [Embedded Systems Portfolio](https://github.com/sandhyaaa07/sandhya-07-portfolio) | My portfolio website showcasing projects, skills and education. [Live site](https://sandhya-07-portfolio.vercel.app/) | HTML |
 
 ## 🛠️ Tech Stack
 
 **Languages**
 
 ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white)
+![Embedded C](https://img.shields.io/badge/-Embedded%20C-00599C?style=flat&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 
 **Frameworks & Libraries**
@@ -40,14 +49,31 @@
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 ![RFID](https://img.shields.io/badge/-RFID-000000?style=flat)
-![RTOS](https://img.shields.io/badge/-RTOS-000000?style=flat)
 ![IoT](https://img.shields.io/badge/-IoT-00979D?style=flat)
 
-**Tools & DevOps**
+**Currently Learning**
+
+![RTOS](https://img.shields.io/badge/-RTOS-000000?style=flat)
+![SPI](https://img.shields.io/badge/-SPI-444444?style=flat)
+![I2C](https://img.shields.io/badge/-I2C-444444?style=flat)
+![UART](https://img.shields.io/badge/-UART-444444?style=flat)
+
+**Tools**
 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+## 🎯 Current Focus
+
+- 🔭 Embedded systems and microcontroller-based projects
+- 📚 Learning RTOS and communication protocols (SPI, I2C, UART)
+- 🔧 Building real hardware: Raspberry Pi systems, Arduino projects, RFID access control
+- 💼 Looking for an entry-level opportunity in embedded systems
+
+## 🌐 Portfolio Preview
+
+[![Portfolio](portfolio-screenshot.png)](https://sandhya-07-portfolio.vercel.app/)
 
 ## 📊 GitHub Stats
 
@@ -65,27 +91,6 @@
     <img src="https://streak-stats.demolab.com/?user=sandhyaaa07&theme=dark&hide_border=true" alt="GitHub Streak" />
   </a>
 </p>
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| [mcq-learning-system-raspberry-pi](https://github.com/sandhyaaa07/mcq-learning-system-raspberry-pi) | Hardware MCQ Learning System on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
-| [3D Eye for Blind People](https://sandhya-07-portfolio.vercel.app/) | Assistive device to help blind people sense their surroundings | Arduino, Sensors |
-| [Smart Door Lock System](https://sandhya-07-portfolio.vercel.app/) | Door-lock system on Arduino UNO that reads an RFID card and unlocks only for an authorised card | Arduino UNO, RFID, Embedded C |
-
-Live demo: https://mcq-learning-system-raspberry-pi.onrender.com/
-
-## Website Previews
-
-[![Portfolio](portfolio-screenshot.png)](https://sandhya-07-portfolio.vercel.app/)
-
-## 🎯 Current Focus
-
-- 🔭 Embedded systems and microcontroller-based projects
-- 📚 Learning RTOS and communication protocols (SPI, I2C, UART)
-- 🔧 Building real hardware: Raspberry Pi systems, Arduino projects, RFID access control
-- 💼 Looking for an entry-level opportunity in embedded systems
 
 ## 🔗 Let's Connect
 
