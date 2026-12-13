@@ -96,6 +96,7 @@
 
 [![FOLLOW ON GITHUB](https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandhyaaa07)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sandhya-07-portfolio.vercel.app/)
+[![DOWNLOAD RESUME](https://img.shields.io/badge/DOWNLOAD_RESUME-2563EB?style=for-the-badge&logo=googledocs&logoColor=white)](https://sandhya-07-portfolio.vercel.app/)
 [![GMAIL](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandhyasinha093@gmail.com)
 [![WHATSAPP](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916299591146)
 
