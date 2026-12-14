@@ -30,6 +30,11 @@
 | [Smart Door Lock System](https://sandhya-07-portfolio.vercel.app/) | Door-lock system on Arduino UNO that reads an RFID card and unlocks only for an authorised card | Arduino UNO, RFID, Embedded C |
 | [Embedded Systems Portfolio](https://github.com/sandhyaaa07/sandhya-07-portfolio) | My portfolio website showcasing projects, skills and education. [Live site](https://sandhya-07-portfolio.vercel.app/) | HTML |
 
+## 🏭 Training & Experience
+
+- **Industrial Training on IoT** — Polytropic Services Pvt. Ltd., Patna (7 Jan–3 Feb 2023): four weeks of in-plant/industrial training during my Diploma in Electronics Engineering at Government Polytechnic College, Sitamarhi.
+- **Python Developer Intern** — Codec Technologies Pvt. Ltd. (10 Jul–9 Aug 2026): one-month AICTE & ICAC approved internship.
+
 ## 🛠️ Tech Stack
 
 **Languages**
