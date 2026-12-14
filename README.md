@@ -32,8 +32,14 @@
 
 ## 🏭 Training & Experience
 
+- **Industrial Training in Embedded Systems** — Polytropic Services Pvt. Ltd., Patna (1–28 Dec 2023): four weeks of plant/industrial training, working on internal projects, during my Diploma in Electronics Engineering at Government Polytechnic College, Sitamarhi.
 - **Industrial Training on IoT** — Polytropic Services Pvt. Ltd., Patna (7 Jan–3 Feb 2023): four weeks of in-plant/industrial training during my Diploma in Electronics Engineering at Government Polytechnic College, Sitamarhi.
 - **Python Developer Intern** — Codec Technologies Pvt. Ltd. (10 Jul–9 Aug 2026): one-month AICTE & ICAC approved internship.
+
+## 📜 Certifications
+
+- **Python 3.4.3 Training** — Spoken Tutorial Project, IIT Bombay (Nov 2023)
+- **Cybersecurity Essentials** — Cisco Networking Academy, Certificate of Course Completion (Jan 2022): fundamentals relevant to IoT and embedded security.
 
 ## 🛠️ Tech Stack
 
